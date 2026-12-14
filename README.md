@@ -1,6 +1,9 @@
 # Adobe-Force-Preview
 Force preview rendering of an effect on Adobe Premiere timeline.
 
+Download here:
+https://github.com/pftq/Adobe-Force-Preview/releases/tag/20261214
+
 Some Adobe Premiere effects like the Flicker-Free plugin always recalculate on the timeline with a yellow (no previews) highlight.  This lets you drop a "Force Preview" effect to force Adobe to render previews for it.
 
 <img width="135" height="155" alt="image" src="https://github.com/user-attachments/assets/1539fe4f-ee07-4c21-8c5e-7ba0f4c6430a" />
