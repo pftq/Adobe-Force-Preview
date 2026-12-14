@@ -2,7 +2,9 @@
 Force preview rendering of an effect on Adobe Premiere timeline.
 
 Download here:
-https://github.com/pftq/Adobe-Force-Preview/releases/tag/20261214
+https://github.com/pftq/Adobe-Force-Preview/releases/tag/20261214<br>
+You may also find these useful (one-click to download all [here](https://drive.google.com/drive/folders/1nvQFC5uwsZlf-82LuskCP-qut9xHw-lt?usp=sharing)):\
+• [Adobe CS5 MP4 Fix for Color Tint](https://github.com/pftq/Adobe-CS5-MP4-Fix-for-Color-Tint) (fixes the pink tint old Premiere adds to MP4s)
 
 Some Adobe Premiere effects like the Flicker-Free plugin always recalculate on the timeline with a yellow (no previews) highlight.  This lets you drop a "Force Preview" effect to force Adobe to render previews for it.
 
